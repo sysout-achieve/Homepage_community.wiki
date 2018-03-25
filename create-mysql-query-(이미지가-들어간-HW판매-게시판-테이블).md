@@ -1,6 +1,6 @@
 
 create table bod_hw (
-hw_no int unsigned not null primary key auto_increment,
+hw_no int unsigned not null primary key auto_increment, <br>
 hw_title varchar(100) not null,
 hw_image text not null,
 hw_iteminfo text not null,
