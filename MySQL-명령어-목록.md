@@ -51,6 +51,6 @@ mysql> SELECT * FROM tablename ORDER BY col1 DESC;<br>
 mysql> SELECT col1, korean + math english AS '총점' FROM tablename ORDER BY '총점' ASC;
 
 # UPDATE
-mysql> UPDATE tablename SET col1=새값 WEHER 조건<br>
+mysql> UPDATE tablename SET col1=새값 where 조건<br>
 # DELETE
 mysql> DELETE FROM tablename WEHRE 조건<br>
