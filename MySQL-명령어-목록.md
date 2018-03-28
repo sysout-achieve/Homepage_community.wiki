@@ -57,25 +57,25 @@ mysql> DELETE FROM tablename where 조건<br>
 
 
 <hr>
-/* 테이블 생성 */
+/* 테이블 생성 */<br>
 create table [테이블명](id int,name varchar(20));
 
-/* 컬럼 추가 */
+/* 컬럼 추가 */<br>
 alter table [테이블명] add [컬럼명] [타입] [옵션]; 
 ex) alter table [테이블명] add [컬럼명] varchar(100) not null default '0'; 
 
-/* 컬럼 삭제 */
+/* 컬럼 삭제 */<br>
 alter table [테이블명] drop [컬럼명];
 
-/* 컬럼명 변경 및 타입 변경 */
+/* 컬럼명 변경 및 타입 변경 */<br>
 alter table [테이블명] change [컬럼명] [변경할컬럼명] varchar(12);
 
-/* 컬럼 타입 수정 */
+/* 컬럼 타입 수정 */<br>
 alter table [테이블명] modify [컬럼명] varchar(14);
 
-/* 테이블명 수정 */
+/* 테이블명 수정 */<br>
 alter table [테이블명] rename [변경할테이블명];
 
-/* 테이블 삭제 */
+/* 테이블 삭제 */<br>
 drop table [테이블명];
 
