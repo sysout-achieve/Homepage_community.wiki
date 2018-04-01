@@ -14,7 +14,7 @@ hw_hit int unsigned not null default 0,                 <br>
 hw_date datetime not null                           <br>
 );
 
-
+<hr>
 create table comment_hw(<br>
 co_no int unsigned not null primary key auto_increment,<br>
 hw_no int unsigned not null,<br>
