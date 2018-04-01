@@ -13,3 +13,13 @@ hw_like int unsigned not null default 0,                          <br>
 hw_hit int unsigned not null default 0,                 <br>
 hw_date datetime not null                           <br>
 );
+
+
+create table comment_hw(<br>
+co_no int unsigned not null primary key auto_increment,<br>
+hw_no int unsigned not null,<br>
+co_order int unsigned default 0,<br>
+co_content text not null,<br>
+co_id varchar(20) not null,<br>
+co_date datetime not null<br>
+);<br>
