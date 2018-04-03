@@ -23,3 +23,11 @@ co_content text not null,<br>
 co_id varchar(20) not null,<br>
 co_date datetime not null<br>
 );<br>
+
+<hr>
+create table like( <br>
+num int unsigned not null primary key auto_increment, <br>
+id varchar(20) not null, <br>
+hw_no int(10) not null default 0 <br>
+ );<br>
+
