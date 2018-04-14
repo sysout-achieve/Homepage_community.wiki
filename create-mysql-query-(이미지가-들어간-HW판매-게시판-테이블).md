@@ -31,3 +31,12 @@ id varchar(20) not null, <br>
 hw_no int(10) not null default 0 <br>
  );<br>
 
+<hr>
+create table sale( <br>
+num int unsigned not null primary key auto_increment, <br>
+id varchar(20) not null, <br>
+hw_no int(10) not null default 0,<br>
+price int(20) not null,<br>
+process int(5) not null,<br>
+date datetime not null<br>
+);
