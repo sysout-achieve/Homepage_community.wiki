@@ -40,3 +40,18 @@ price int(20) not null,<br>
 process int(5) not null,<br>
 date datetime not null<br>
 );
+
+<hr>
+create table user_profile( <br>
+id varchar(20) primary key  not null, <br>
+profile_img_str text,<br>
+nickname varchar(20) not null,<br>
+userAge varchar(20),<br>
+kind_sex varchar(20),<br>
+kind_user varchar(5),<br>
+experience varchar(20),<br>
+list varchar(50),<br>
+place text,<br>
+address text,<br>
+checked_designer int(10) default 0<br>
+);
