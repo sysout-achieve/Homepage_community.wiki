@@ -79,3 +79,6 @@ alter table [테이블명] rename [변경할테이블명];
 /* 테이블 삭제 */<br>
 drop table [테이블명];
 
+/* 테이블 초기화*/<br>
+truncate [테이블명];
+
